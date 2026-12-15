@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "databricks-lakehouse-rt-benchmark"
+version = "0.1.0"
+description = "Lakehouse real-time SQL benchmark harness"
+readme = "README.md"
+requires-python = ">=3.11"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "databricks-sql-connector[kernel]>=4.9",
+    "databricks-sdk>=0.162",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+lakehouse-rt-benchmark = "lakehouse_rt_benchmark.run_shell:main"
+lakehouse-rt-format-results = "lakehouse_rt_benchmark.format_results:main"
+
+[tool.setuptools]
+packages = [
+    "lakehouse_rt_benchmark",
+    "lakehouse_rt_benchmark.load",
+    "lakehouse_rt_benchmark.queries",
+    "lakehouse_rt_benchmark.queries.tpch",
+    "lakehouse_rt_benchmark.validation",
+]
+include-package-data = true
+
+[tool.setuptools.package-dir]
+lakehouse_rt_benchmark = "."
+"lakehouse_rt_benchmark.load" = "load"
+"lakehouse_rt_benchmark.queries" = "queries"
+"lakehouse_rt_benchmark.queries.tpch" = "queries/tpch"
+"lakehouse_rt_benchmark.validation" = "validation"
+
+[tool.setuptools.package-data]
+lakehouse_rt_benchmark = ["LICENSE", "NOTICE"]
+"lakehouse_rt_benchmark.queries.tpch" = ["q*.sql"]

@@ -1,0 +1,3 @@
+include LICENSE NOTICE README.md requirements.txt requirements-dev.txt config.env.example run.sh
+recursive-include queries/tpch q*.sql
+recursive-include tests test_*.py

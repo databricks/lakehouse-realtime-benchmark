@@ -1,0 +1,30 @@
+Copyright (2026) Databricks, Inc.
+This Software includes software developed at Databricks (https://www.databricks.com/) and its use is subject to the included LICENSE file.
+
+TPC Benchmark™ H (TPC-H) Attribution
+
+This project includes SQL files derived from the TPC Benchmark™ H (TPC-H) Standard Specification. TPC Benchmark™, TPC-H, QppH, QthH, and QphH are trademarks of the Transaction Processing Performance Council. Copyright © Transaction Processing Performance Council. These results are not comparable to published TPC-H results, as they are unaudited and do not comply with the full TPC-H benchmark specification.
+
+Apache License 2.0
+
+This Software contains code from the following open source projects, licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+Package: databricks-sql-connector
+Project URL: https://github.com/databricks/databricks-sql-python
+Copyright: Copyright 2022 Databricks, Inc.
+
+Package: databricks-sdk
+Project URL: https://github.com/databricks/databricks-sdk-py
+Copyright: Copyright 2023 Databricks, Inc. All rights reserved.
+
+Package: requests
+Project URL: https://github.com/psf/requests
+Copyright: Copyright 2019 Kenneth Reitz
+
+BSD 3-Clause License
+
+This Software contains code from the following open source projects, licensed under the BSD 3-Clause license (https://opensource.org/license/bsd-3-clause).
+
+Package: sqlparse
+Project URL: https://github.com/andialbrecht/sqlparse
+Copyright: Copyright (c) 2016, Andi Albrecht albrecht.andi@gmail.com

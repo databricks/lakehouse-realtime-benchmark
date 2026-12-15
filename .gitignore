@@ -1,0 +1,13 @@
+# Local Databricks configuration must not be committed.
+.databrickscfg
+/config.env
+
+# Benchmark results are not committed.
+results/
+sample-results/
+sample_results/
+*.log
+
+# Local Python environments and caches.
+.venv/
+__pycache__/

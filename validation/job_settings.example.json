@@ -1,0 +1,22 @@
+{
+  "name": "Lakehouse//RT Benchmark validation",
+  "max_concurrent_runs": 1,
+  "tasks": [
+    {
+      "task_key": "benchmark_sf1",
+      "notebook_task": {
+        "notebook_path": "__NOTEBOOK_FOLDER__/run_notebook",
+        "source": "WORKSPACE",
+        "base_parameters": {
+          "01_workload": "tpch_sf1",
+          "02_warehouse_id": "__WAREHOUSE_ID__",
+          "03_catalog": "__DESTINATION_CATALOG__",
+          "04_authentication": "Create OAuth",
+          "05_setup_warehouse_id": "__WRITABLE_SERVERLESS_WAREHOUSE_ID__"
+        }
+      },
+      "timeout_seconds": 3600,
+      "max_retries": 0
+    }
+  ]
+}
